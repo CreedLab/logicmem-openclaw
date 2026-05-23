@@ -1,0 +1,47 @@
+{
+  "id": "logicmem-memory",
+  "name": "LogicMem Memory",
+  "description": "Long-term memory server for AI agents. Provides persistent memory, recall, session context, and outcome tracking via the LogicMem protocol.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": {
+    "name": "LogicFrame LLC",
+    "email": "edcreed@logicframe.io"
+  },
+  "homepage": "https://logicmem.io",
+  "categories": ["memory", "ai-tools", "productivity"],
+  "keywords": ["memory", "ai-memory", "long-term-memory", "agent-memory", "logicmem"],
+  "activation": {
+    "onStartup": true
+  },
+  "enabledByDefault": true,
+  "contracts": {
+    "tools": [
+      "logicmem_memory_log",
+      "logicmem_memory_recall",
+      "logicmem_memory_session",
+      "logicmem_memory_outcome",
+      "logicmem_memory_stats",
+      "logicmem_memory_health"
+    ]
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "enabled": {
+        "type": "boolean",
+        "default": true
+      },
+      "apiKey": {
+        "type": "string",
+        "description": "LogicMem API key (or set MEMORY_API_KEY env var)"
+      },
+      "baseUrl": {
+        "type": "string",
+        "default": "http://5.78.202.35:8421",
+        "description": "Memory server base URL"
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "@logicframe/logicmem-memory",
+  "version": "1.0.0",
+  "description": "Long-term memory server for AI agents. Provides persistent memory, recall, session context, and outcome tracking via the LogicMem protocol.",
+  "main": "dist/index.js",
+  "type": "module",
+  "author": "LogicFrame LLC <edcreed@logicframe.io>",
+  "license": "MIT",
+  "homepage": "https://logicmem.io",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/logicframe/logicmem-openclaw.git",
+    "directory": "packages/plugin-openclaw"
+  },
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "memory",
+    "ai-memory",
+    "logicmem",
+    "long-term-memory",
+    "agent-memory",
+    "mcp"
+  ],
+  "openclaw": {
+    "plugin": "./openclaw.plugin.json",
+    "extensions": ["./dist/index.js"],
+    "runtimeExtensions": ["./dist/index.js"],
+    "compat": {
+      "pluginApi": ">=2026.3.24-beta.2"
+    },
+    "build": {
+      "openclawVersion": "2026.4.2",
+      "pluginSdkVersion": "2026.3.24-beta.2"
+    },
+    "install": {
+      "clawhubSpec": "clawhub:@logicframe/logicmem-memory",
+      "npmSpec": "@logicframe/logicmem-memory",
+      "defaultChoice": "clawhub",
+      "minHostVersion": ">=2026.3.24-beta.2"
+    }
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.3.24-beta.2"
+  }
+}
